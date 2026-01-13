@@ -1,0 +1,140 @@
+{
+  "project_info": {
+    "project_number": "1022060321341",
+    "project_id": "gatsbyrideshare",
+    "storage_bucket": "gatsbyrideshare.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022060321341:android:1d535f74130f9e28122854",
+        "android_client_info": {
+          "package_name": "driver.getride.taxi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022060321341-fce1hbj4rfkea3ep5i21tf6eg6kgguof.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "driver.getride.taxi",
+            "certificate_hash": "c0919ead6a94a79bf4b029d7703814ea6b26edcb"
+          }
+        },
+        {
+          "client_id": "1022060321341-lq006b92em8t7kecdavgepqutfr4bi76.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "driver.getride.taxi",
+            "certificate_hash": "dabebeeed7fd429ad186382bd14456e32bb1591b"
+          }
+        },
+        {
+          "client_id": "1022060321341-3p21cv1hu6d2jk9lejp509g0jp34mk4c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi62G7s0eXnCzwbDYYDIj8yDF0drF0_2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022060321341-3p21cv1hu6d2jk9lejp509g0jp34mk4c.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1022060321341-0c5f614tgu3358is65esg6v6kat912mn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "getride.user.taxi",
+                "app_store_id": "6458739721"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022060321341:android:190f8c91e45b5201122854",
+        "android_client_info": {
+          "package_name": "getride.user.taxi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022060321341-a480lq87svbk3m48oqice5v9ujbgn8nj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "getride.user.taxi",
+            "certificate_hash": "5d297f80ef20d5c09fbc71476b80e64da0400386"
+          }
+        },
+        {
+          "client_id": "1022060321341-dfrbmtavompt3v1rk866quosiknf05qp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "getride.user.taxi",
+            "certificate_hash": "fa0da3a5406f27d30da17b0543d6355edb117f81"
+          }
+        },
+        {
+          "client_id": "1022060321341-l4jc9qifak0v6bbrfl6uiol4sc5p2pl3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "getride.user.taxi",
+            "certificate_hash": "c0919ead6a94a79bf4b029d7703814ea6b26edcb"
+          }
+        },
+        {
+          "client_id": "1022060321341-lqbglgjm9qprf8kj3hk77dbvef9nihvd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "getride.user.taxi",
+            "certificate_hash": "f19b10a1ce239a1a8a23248fa0e7a0ea3e2d1981"
+          }
+        },
+        {
+          "client_id": "1022060321341-nv2qfm4522bq9c9lresr8m20r0vthf1b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "getride.user.taxi",
+            "certificate_hash": "dabebeeed7fd429ad186382bd14456e32bb1591b"
+          }
+        },
+        {
+          "client_id": "1022060321341-3p21cv1hu6d2jk9lejp509g0jp34mk4c.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi62G7s0eXnCzwbDYYDIj8yDF0drF0_2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022060321341-3p21cv1hu6d2jk9lejp509g0jp34mk4c.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1022060321341-0c5f614tgu3358is65esg6v6kat912mn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "getride.user.taxi",
+                "app_store_id": "6458739721"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
